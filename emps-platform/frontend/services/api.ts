@@ -7,7 +7,7 @@
 const APP_API_URL =
   process.env.NEXT_PUBLIC_APP_API_URL ??
   process.env.NEXT_PUBLIC_API_URL ??
-  "http://192.168.15.7:5000";
+  "http://localhost:5000";
 
 export type AppSession = {
   id?: string;
